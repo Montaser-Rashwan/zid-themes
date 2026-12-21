@@ -80,6 +80,25 @@
     font-weight:800;display:grid;place-items:center;font-size:.9rem}
   .why-item h3{font-size:1rem;margin:0 0 2px}
   .why-item p{margin:0;font-size:.9rem;color:#544f45}
+  /* smart preview picker */
+  .picker{padding:6px 0 40px}
+  .picker-card{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;
+    background:linear-gradient(180deg,#eaf2ee,#f4f8f5);border:1px solid #d6e5dd;border-radius:20px;padding:24px 26px}
+  .picker-copy{flex:1 1 420px;min-width:0}
+  .picker-eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:.78rem;font-weight:800;
+    color:var(--accent);background:#fff;border:1px solid #d6e5dd;border-radius:999px;padding:4px 12px}
+  .picker-card h2{font-size:clamp(1.15rem,2.4vw,1.45rem);margin:12px 0 6px;line-height:1.5}
+  .picker-card p{margin:0;font-size:.95rem;color:#41544c;max-width:56ch}
+  .picker-actions{display:flex;flex-direction:column;align-items:flex-start;gap:8px;flex:0 1 auto}
+  .picker-btn{padding:13px 24px;font-size:1rem}
+  .picker-note{font-size:.8rem;color:var(--muted)}
+  @media (max-width:640px){
+    .picker{padding:2px 0 30px}
+    .picker-card{padding:20px 18px;gap:16px;border-radius:18px}
+    .picker-actions{width:100%}
+    .picker-btn{width:100%}
+    .picker-note{width:100%;text-align:center}
+  }
   /* footer */
   footer{padding:38px 0 46px;background:#141b18;color:#dfe6e1}
   footer h2{font-size:1.25rem;margin:0 0 6px;color:#fff}
@@ -253,6 +272,22 @@
           </div>
         </article>
 
+      </div>
+    </div>
+  </section>
+
+  <section class="picker" aria-labelledby="picker-title">
+    <div class="wrap">
+      <div class="picker-card">
+        <div class="picker-copy">
+          <span class="picker-eyebrow">أداة المعاينة الذكية</span>
+          <h2 id="picker-title">مش عارف تختار؟ شوف الثيم المناسب لنشاطك في دقيقة</h2>
+          <p>اختار نشاط متجرك، جرّب معاينة حية بمقاس الموبايل أو الكمبيوتر، وقارن بين ثيمين جنب بعض قبل ما تقرر.</p>
+        </div>
+        <div class="picker-actions">
+          <a class="btn btn-primary picker-btn" href="https://montaser-rashwan.github.io/zid-preview/">افتح أداة المعاينة</a>
+          <span class="picker-note">مجاني · بدون تسجيل</span>
+        </div>
       </div>
     </div>
   </section>
